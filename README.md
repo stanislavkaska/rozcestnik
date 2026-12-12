@@ -7,6 +7,7 @@ Rozcestník projektů na doméně **[www.zkusmo.cz](https://www.zkusmo.cz)**:
 3. **Navštívili jsme** — [navstivilijsme.zkusmo.cz](https://navstivilijsme.zkusmo.cz)
 4. **Panel** — [panel.zkusmo.cz](https://panel.zkusmo.cz)
 5. **Rozhodovač** — [rozhodovac.zkusmo.cz](https://rozhodovac.zkusmo.cz)
+6. **LED závěs** — [led.zkusmo.cz](https://led.zkusmo.cz)
 
 ## Nasazení (GitHub Pages)
 
