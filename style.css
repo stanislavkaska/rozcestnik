@@ -220,6 +220,13 @@ a, button, [role="button"], .project-card, .project-card * {
   --accent-glow: rgba(34, 197, 94, 0.18);
 }
 
+.project-card.accent-yellow {
+  --accent: #fcc300;
+  --accent-soft: rgba(252, 195, 0, 0.14);
+  --accent-border: rgba(252, 195, 0, 0.45);
+  --accent-glow: rgba(252, 195, 0, 0.18);
+}
+
 .project-card:hover {
   border-color: var(--accent-border);
   box-shadow: 0 10px 28px -6px rgba(0, 0, 0, 0.55), 0 0 22px var(--accent-glow);
@@ -266,6 +273,11 @@ a, button, [role="button"], .project-card, .project-card * {
 .card-icon.icon-green {
   background: linear-gradient(135deg, #147a3f, #22c55e);
   box-shadow: 0 6px 20px rgba(34, 197, 94, 0.30);
+}
+
+.card-icon.icon-yellow {
+  background: linear-gradient(135deg, #e0a800, #fcc300);
+  box-shadow: 0 6px 20px rgba(252, 195, 0, 0.28);
 }
 
 .project-card:hover .card-icon {
@@ -391,6 +403,11 @@ a, button, [role="button"], .project-card, .project-card * {
     width: 24px;
     height: auto;
     max-height: 24px;
+  }
+
+  .card-icon.icon-yellow svg {
+    width: 32px;
+    max-height: 32px;
   }
 
   .card-title-row {
