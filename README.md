@@ -8,7 +8,8 @@ Rozcestník projektů na doméně **[www.zkusmo.cz](https://www.zkusmo.cz)**:
 4. **Panel** — [panel.zkusmo.cz](https://panel.zkusmo.cz)
 5. **Rozhodovač** — [rozhodovac.zkusmo.cz](https://rozhodovac.zkusmo.cz)
 6. **LED závěs** — [led.zkusmo.cz](https://led.zkusmo.cz)
-7. **Plachty Tábor** — [plachty.zkusmo.cz](https://plachty.zkusmo.cz)
+7. **Plachty Tábor** — [app.plachtytabor.cz](https://app.plachtytabor.cz)
+8. **Ciferník 24** — [cifernik.zkusmo.cz](https://cifernik.zkusmo.cz)
 
 ## Nasazení (GitHub Pages)
 

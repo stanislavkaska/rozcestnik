@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>zkusmo.cz</title>
-  <meta name="description" content="Projekty na doméně zkusmo.cz — Fotíme dronem, Muzeum vozidel Pořežany, Navštívili jsme, Panel, Rozhodovač, LED závěs a Plachty Tábor.">
+  <meta name="description" content="Projekty na doméně zkusmo.cz — Fotíme dronem, Muzeum vozidel Pořežany, Navštívili jsme, Panel, Rozhodovač, LED závěs, Plachty Tábor a Ciferník 24.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -142,10 +142,41 @@
         </a>
 
         <!-- 5. Rozhodovač -->
-        <a href="https://rozhodovac.zkusmo.cz" class="project-card accent-orange">
-          <div class="card-icon icon-orange" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="34" height="34" fill="#ffffff">
-              <path d="M12 3.2C13.6 3.2 14.7 4.2 15.6 6L19.9 15.6C20.8 17.6 20.1 19.8 18.4 20.4C17 20.9 15.7 20 14.7 18.4C13.7 16.6 13 14.4 12 14.4C11 14.4 10.3 16.6 9.3 18.4C8.3 20 7 20.9 5.6 20.4C3.9 19.8 3.2 17.6 4.1 15.6L8.4 6C9.3 4.2 10.4 3.2 12 3.2Z" />
+        <a href="https://rozhodovac.zkusmo.cz" class="project-card accent-antigravity">
+          <div class="card-icon icon-antigravity" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="44" height="44" fill="none">
+              <defs>
+                <clipPath id="agy-logo-clip">
+                  <path d="M32 8 C39.2 8 43.4 16.5 47.6 30.2 C50.6 39.8 54.2 48.2 56.8 52.4 C58 54.4 56.3 56.6 53.6 56 C49 55 44.6 48.6 40.6 42.2 C37.6 37.4 35.1 34.6 32 34.6 C28.9 34.6 26.4 37.4 23.4 42.2 C19.4 48.6 15 55 10.4 56 C7.7 56.6 6 54.4 7.2 52.4 C9.8 48.2 13.4 39.8 16.4 30.2 C20.6 16.5 24.8 8 32 8 Z" />
+                </clipPath>
+                <radialGradient id="agy-green" cx="32%" cy="38%" r="42%">
+                  <stop offset="0%" stop-color="#34A853" stop-opacity="1" />
+                  <stop offset="60%" stop-color="#34A853" stop-opacity="0.55" />
+                  <stop offset="100%" stop-color="#34A853" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="agy-yellow" cx="46%" cy="17%" r="34%">
+                  <stop offset="0%" stop-color="#FBBC04" stop-opacity="1" />
+                  <stop offset="65%" stop-color="#FBBC04" stop-opacity="0.6" />
+                  <stop offset="100%" stop-color="#FBBC04" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="agy-red" cx="68%" cy="32%" r="36%">
+                  <stop offset="0%" stop-color="#EA4335" stop-opacity="1" />
+                  <stop offset="60%" stop-color="#EA4335" stop-opacity="0.55" />
+                  <stop offset="100%" stop-color="#EA4335" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="agy-blue" cx="50%" cy="68%" r="48%">
+                  <stop offset="0%" stop-color="#4285F4" stop-opacity="0.95" />
+                  <stop offset="70%" stop-color="#3186FF" stop-opacity="0.45" />
+                  <stop offset="100%" stop-color="#3186FF" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <g clip-path="url(#agy-logo-clip)">
+                <rect width="64" height="64" fill="#3186FF" />
+                <rect width="64" height="64" fill="url(#agy-green)" />
+                <rect width="64" height="64" fill="url(#agy-red)" />
+                <rect width="64" height="64" fill="url(#agy-yellow)" />
+                <rect width="64" height="64" fill="url(#agy-blue)" />
+              </g>
             </svg>
           </div>
           <div class="card-body">
@@ -214,7 +245,7 @@
         </a>
 
         <!-- 7. Plachty Tábor -->
-        <a href="https://plachty.zkusmo.cz" class="project-card accent-yellow">
+        <a href="https://app.plachtytabor.cz" class="project-card accent-yellow">
           <div class="card-icon icon-yellow" aria-hidden="true">
             <svg viewBox="0 0 64 64" width="46" height="46" fill="none">
               <g stroke="#303030" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
@@ -228,10 +259,35 @@
           <div class="card-body">
             <div class="card-title-row">
               <h2>Plachty Tábor</h2>
-              <span class="card-domain">plachty.zkusmo.cz</span>
+              <span class="card-domain">app.plachtytabor.cz</span>
             </div>
             <p class="card-desc">
               Webová aplikace pro kompletní řízení zakázkové výroby plachet, pergol, autoplachet a bazénových fólií. Pokrývá celý průběh od poptávky a zaměření s fotodokumentací přes nabídky, výrobu a montáž s podpisem až po fakturaci.
+            </p>
+          </div>
+          <div class="card-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"/>
+              <path d="m12 5 7 7-7 7"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- 8. Ciferník 24 -->
+        <a href="https://cifernik.zkusmo.cz" class="project-card accent-mono">
+          <div class="card-icon icon-mono" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="52" height="52" fill="none">
+              <circle cx="32" cy="32" r="26.5" fill="#000000" stroke="#ffffff" stroke-width="1.8" />
+              <text x="31.5" y="40.8" text-anchor="middle" fill="#ffffff" font-family="'DM Sans', sans-serif" font-weight="700" font-size="25" letter-spacing="-0.8">24</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h2>Ciferník 24</h2>
+              <span class="card-domain">cifernik.zkusmo.cz</span>
+            </div>
+            <p class="card-desc">
+              Minimalistický digitální WFF v2 ciferník pro Samsung Galaxy Watch (Wear OS 5 &amp; 6) s živým 24hodinovým grafem teploty a srážek z Open-Meteo, českým datem, 6 komplikacemi, východem Slunce a 5 barevnými motivy.
             </p>
           </div>
           <div class="card-arrow" aria-hidden="true">
